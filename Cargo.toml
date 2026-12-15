@@ -29,7 +29,7 @@ text = { path = "crates/text" }
 theme = { path = "crates/theme" }
 
 winit = "0.30"
-wgpu = { version = "30", default-features = false, features = ["std", "metal", "wgsl"] }
+wgpu = { version = "31", default-features = false, features = ["std", "metal", "wgsl"] }
 cosmic-text = "0.19"
 ropey = "1.6"
 muda = "0.21"
