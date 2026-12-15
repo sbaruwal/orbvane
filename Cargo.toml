@@ -33,7 +33,7 @@ wgpu = { version = "30", default-features = false, features = ["std", "metal", "
 cosmic-text = "0.19"
 ropey = "1.6"
 muda = "0.21"
-rfd = "0.17"
+rfd = "0.18"
 bytemuck = { version = "1", features = ["derive"] }
 serde = { version = "1", features = ["derive"] }
 serde_json = { version = "1", features = ["preserve_order"] }
